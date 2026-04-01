@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/saved-searches/route": "/api/saved-searches",
+  "/api/webhooks/clerk/route": "/api/webhooks/clerk",
+  "/admin/health/page": "/admin/health",
+  "/admin/events/page": "/admin/events",
+  "/page": "/",
+  "/sign-in/[[...sign-in]]/page": "/sign-in/[[...sign-in]]",
+  "/sign-up/[[...sign-up]]/page": "/sign-up/[[...sign-up]]",
+  "/submit-event/page": "/submit-event",
+  "/(auth)/dashboard/page": "/dashboard",
+  "/(auth)/vendor/compliance/page": "/vendor/compliance",
+  "/(auth)/dashboard/saved-searches/page": "/dashboard/saved-searches",
+  "/(public)/vendors/[id]/page": "/vendors/[id]",
+  "/(public)/events/page": "/events",
+  "/(auth)/vendor/profile/page": "/vendor/profile",
+  "/(public)/vendors/page": "/vendors"
+}

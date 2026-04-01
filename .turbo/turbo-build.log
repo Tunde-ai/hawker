@@ -1,0 +1,39 @@
+
+> @hawker/web@0.0.1 build
+> next build
+
+   ▲ Next.js 15.5.14
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy] Serializing big strings (194kiB) impacts deserialization performance (consider using Buffer instead and decode when needed)
+ ✓ Compiled successfully in 5.4s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/7) ...
+   Generating static pages (1/7) 
+   Generating static pages (3/7) 
+   Generating static pages (5/7) 
+ ✓ Generating static pages (7/7)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      138 B         102 kB
+├ ○ /_not-found                            986 B         103 kB
+├ ƒ /api/webhooks/clerk                    138 B         102 kB
+├ ƒ /dashboard                             138 B         102 kB
+├ ○ /events                                138 B         102 kB
+├ ƒ /sign-in/[[...sign-in]]              2.05 kB         140 kB
+├ ƒ /sign-up/[[...sign-up]]              2.05 kB         140 kB
+└ ƒ /vendors/[id]                          138 B         102 kB
++ First Load JS shared by all             102 kB
+  ├ chunks/18-90b700ea37b686a2.js          46 kB
+  ├ chunks/87c73c54-24122e7b92478d00.js  54.2 kB
+  └ other shared chunks (total)          1.99 kB
+
+
+ƒ Middleware                             84.6 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

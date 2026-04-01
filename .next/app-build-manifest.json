@@ -1,0 +1,160 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/_not-found/page-e78f5a8f3567efe0.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/css/b961f076dd4c01e8.css",
+      "static/chunks/cd24890f-0940c999d9d9bb87.js",
+      "static/chunks/211-56974e9362bd2c2b.js",
+      "static/chunks/556-942bcddce9d58db3.js",
+      "static/chunks/939-1a9103f940cc2151.js",
+      "static/chunks/app/layout-84c37f6a18befe7e.js"
+    ],
+    "/api/saved-searches/route": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/api/saved-searches/route-59e424b054b0e17e.js"
+    ],
+    "/api/webhooks/clerk/route": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/api/webhooks/clerk/route-59e424b054b0e17e.js"
+    ],
+    "/admin/health/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/admin/health/page-59e424b054b0e17e.js"
+    ],
+    "/admin/events/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/admin/events/page-172a4a776a7757f9.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/page-59e424b054b0e17e.js"
+    ],
+    "/sign-in/[[...sign-in]]/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/211-56974e9362bd2c2b.js",
+      "static/chunks/556-942bcddce9d58db3.js",
+      "static/chunks/app/sign-in/[[...sign-in]]/page-dab34b3334f8ffa8.js"
+    ],
+    "/sign-up/[[...sign-up]]/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/211-56974e9362bd2c2b.js",
+      "static/chunks/556-942bcddce9d58db3.js",
+      "static/chunks/app/sign-up/[[...sign-up]]/page-dab34b3334f8ffa8.js"
+    ],
+    "/submit-event/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/submit-event/page-c361a8363905e7b9.js"
+    ],
+    "/(auth)/layout": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/211-56974e9362bd2c2b.js",
+      "static/chunks/556-942bcddce9d58db3.js",
+      "static/chunks/app/(auth)/layout-dab34b3334f8ffa8.js"
+    ],
+    "/(auth)/dashboard/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/(auth)/dashboard/page-59e424b054b0e17e.js"
+    ],
+    "/(auth)/vendor/compliance/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/211-56974e9362bd2c2b.js",
+      "static/chunks/664-40d1f72cbd03ca79.js",
+      "static/chunks/app/(auth)/vendor/compliance/page-8c96a27586f0492d.js"
+    ],
+    "/(auth)/dashboard/saved-searches/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/(auth)/dashboard/saved-searches/page-492e5e3ddc21a9ca.js"
+    ],
+    "/(public)/layout": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/app/(public)/layout-59e424b054b0e17e.js"
+    ],
+    "/(public)/vendors/[id]/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/489-f1f503def366c27e.js",
+      "static/chunks/664-40d1f72cbd03ca79.js",
+      "static/chunks/app/(public)/vendors/[id]/page-b845712c176b2dd0.js"
+    ],
+    "/(public)/events/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/css/4dba93c7b43fbc3d.css",
+      "static/chunks/603-17c4f8a8b005476d.js",
+      "static/chunks/479-1f8dcbe50ea67f71.js",
+      "static/chunks/app/(public)/events/page-f678807b772815c0.js"
+    ],
+    "/(auth)/vendor/profile/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/211-56974e9362bd2c2b.js",
+      "static/chunks/489-f1f503def366c27e.js",
+      "static/chunks/app/(auth)/vendor/profile/page-f7aa334943acf15a.js"
+    ],
+    "/(public)/vendors/page": [
+      "static/chunks/webpack-dff03264db7f60aa.js",
+      "static/chunks/87c73c54-09e1ba5c70e60a51.js",
+      "static/chunks/18-8baa6663f0fef7f9.js",
+      "static/chunks/main-app-8c0a1de138fab310.js",
+      "static/chunks/489-f1f503def366c27e.js",
+      "static/chunks/664-40d1f72cbd03ca79.js",
+      "static/chunks/603-17c4f8a8b005476d.js",
+      "static/chunks/app/(public)/vendors/page-05afb01648d8c68a.js"
+    ]
+  }
+}

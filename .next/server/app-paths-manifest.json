@@ -1,0 +1,18 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/saved-searches/route": "app/api/saved-searches/route.js",
+  "/api/webhooks/clerk/route": "app/api/webhooks/clerk/route.js",
+  "/admin/health/page": "app/admin/health/page.js",
+  "/admin/events/page": "app/admin/events/page.js",
+  "/page": "app/page.js",
+  "/sign-in/[[...sign-in]]/page": "app/sign-in/[[...sign-in]]/page.js",
+  "/sign-up/[[...sign-up]]/page": "app/sign-up/[[...sign-up]]/page.js",
+  "/submit-event/page": "app/submit-event/page.js",
+  "/(auth)/dashboard/page": "app/(auth)/dashboard/page.js",
+  "/(auth)/vendor/compliance/page": "app/(auth)/vendor/compliance/page.js",
+  "/(auth)/dashboard/saved-searches/page": "app/(auth)/dashboard/saved-searches/page.js",
+  "/(public)/vendors/[id]/page": "app/(public)/vendors/[id]/page.js",
+  "/(public)/events/page": "app/(public)/events/page.js",
+  "/(auth)/vendor/profile/page": "app/(auth)/vendor/profile/page.js",
+  "/(public)/vendors/page": "app/(public)/vendors/page.js"
+}

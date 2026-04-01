@@ -1,0 +1,48 @@
+{
+  "name": "@hawker/web",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.3.0",
+    "@clerk/nextjs": "^7.0.6",
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@hawker/db": "*",
+    "@hawker/types": "*",
+    "@types/mapbox-gl": "^3.4.1",
+    "algoliasearch": "^5.50.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.7.0",
+    "mapbox-gl": "^3.20.0",
+    "next": "^15.0.0",
+    "posthog-js": "^1.363.4",
+    "posthog-node": "^5.28.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-instantsearch": "^7.28.1",
+    "react-instantsearch-nextjs": "^1.1.3",
+    "react-map-gl": "^8.1.0",
+    "shadcn": "^4.1.2",
+    "stripe": "^21.0.1",
+    "svix": "^1.89.0",
+    "tailwind-merge": "^3.5.0",
+    "tw-animate-css": "^1.4.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
